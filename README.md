@@ -8,8 +8,17 @@
 - **[Would you apply at 86/100?](https://raoul.pages.dev/upwork-automater#experiment)** See why I kept a strong match under review.
 - **[Can I claim this tool saved time?](https://raoul.pages.dev/solonerva-apply#experiment)** Check the source, then withdraw its approval.
 
-[See a test reject an unsupported claim](https://github.com/raoul135/project-e-showcase/blob/main/tests/test_model_evaluation_v2.py#L42-L48) · [Portfolio](https://raoul.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/raoul-elevitsky-ai/)
+## Selected projects
 
-Antwerp, Belgium · Open to remote roles and freelance work.
+<p align="center">
+  <a href="https://github.com/raoul135/upwork-job-alert-assistant"><picture><source media="(max-width: 930px)" srcset="assets/work/upwork-compact.webp"><img src="assets/work/upwork.webp" width="49%" alt="Upwork Job Alert Assistant — rank job alerts and review the evidence behind each score"></picture></a>
+  <a href="https://github.com/raoul135/solonerva-apply-14"><picture><source media="(max-width: 930px)" srcset="assets/work/apply-compact.webp"><img src="assets/work/apply.webp" width="49%" alt="SoloNerva Apply 14 — check a time-saving claim against an approved note"></picture></a>
+  <a href="https://github.com/raoul135/nerva-engine"><picture><source media="(max-width: 930px)" srcset="assets/work/nerva-compact.webp"><img src="assets/work/nerva.webp" width="49%" alt="Nerva Engine — catch a changed number in a quotation"></picture></a>
+  <a href="https://github.com/raoul135/project-x-crypto-trade-retrieval-system"><picture><source media="(max-width: 930px)" srcset="assets/work/project-x-compact.webp"><img src="assets/work/project-x.webp" width="49%" alt="Project-X — search a trade journal with local models and Qdrant"></picture></a>
+  <a href="https://github.com/raoul135/crypto-tracker"><picture><source media="(max-width: 930px)" srcset="assets/work/crypto-tracker-compact.webp"><img src="assets/work/crypto-tracker.webp" width="49%" alt="Crypto-Tracker — compare market data from two sources by date"></picture></a>
+  <a href="https://github.com/raoul135/PDF-DOCX-Contact-Extractor"><picture><source media="(max-width: 930px)" srcset="assets/work/contacts-compact.webp"><img src="assets/work/contacts.webp" width="49%" alt="PDF &amp; Word Contact Extractor — turn labelled contacts into CSV rows"></picture></a>
+</p>
 
-[solonerva@outlook.com](mailto:solonerva@outlook.com)
+[See a test reject an unsupported claim](https://github.com/raoul135/upwork-job-alert-assistant/blob/main/tests/test_model_evaluation_v2.py#L42-L48) · [Portfolio](https://raoul.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/raoul-elevitsky-ai/)
+
+Antwerp, Belgium · Open to remote roles and freelance work · [solonerva@outlook.com](mailto:solonerva@outlook.com)
