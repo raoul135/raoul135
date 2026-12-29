@@ -5,8 +5,9 @@
 
 **Check the evidence before you act on an AI recommendation.** I use Python, n8n and locally hosted LLMs to show you the email behind a score or the document passage behind a claim.
 
-- **[Would you apply at 86/100?](https://raoul.pages.dev/upwork-automater#experiment)** See why I kept a strong match under review.
-- **[Can I claim this tool saved time?](https://raoul.pages.dev/solonerva-apply#experiment)** Check the source, then withdraw its approval.
+- **[Would you ship a rule that passed 328 tables?](https://raoul.pages.dev/nerva-engine#advanced)** My local model recommended it twice. A control test caught ten regressions.
+- **[What changed when I linked the evidence?](https://raoul.pages.dev/solonerva-apply#advanced)** Complete replies went from 12 to 23 on the same 23 answerable CV questions.
+- **[Would you send this proposal?](https://raoul.pages.dev/upwork-automater#advanced)** Inspect one recorded job decision and check a fictional draft against the evidence.
 
 ## Selected projects
 
