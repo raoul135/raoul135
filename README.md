@@ -3,11 +3,17 @@
   <img src="assets/dawn.jpg" width="100%" alt="Raoul Elevitsky · Local AI Automation Specialist in Antwerp, Belgium. A gold ring frames the horizon.">
 </picture>
 
-**Check the evidence before you act on an AI recommendation.** I use Python, n8n and locally hosted LLMs to show you the email behind a score or the document passage behind a claim.
+## I build automation around local language models.
 
-- **[Would you ship a rule that passed 328 tables?](https://raoul.pages.dev/nerva-engine#advanced)** My local model recommended it twice. A control test caught ten regressions.
-- **[What changed when I linked the evidence?](https://raoul.pages.dev/solonerva-apply#advanced)** Complete replies went from 12 to 23 on the same 23 answerable CV questions.
-- **[Would you send this proposal?](https://raoul.pages.dev/upwork-automater#advanced)** Inspect one recorded job decision and check a fictional draft against the evidence.
+I’m Raoul Elevitsky, a Local AI Automation Specialist in Antwerp. I use Python and n8n to turn job emails into shortlists and build assistants that show which document passage supports each answer.
+
+**[Watch six projects in 54 seconds](https://raoul.pages.dev/#reel)** &nbsp; · &nbsp; [Step through my workflows](https://raoul.pages.dev/systems) &nbsp; · &nbsp; [Download my CV](https://raoul.pages.dev/Raoul-Elevitsky-CV.pdf)
+
+### Three engineering decisions
+
+- **[SoloNerva Apply](https://raoul.pages.dev/solonerva-apply#advanced)** · Linking related passages raised complete answers from 12 to 23 on the same 23 questions about one CV. The slowest request took longer. [Inspect the Python example](https://github.com/raoul135/solonerva-apply-14).
+- **[Nerva Engine](https://raoul.pages.dev/nerva-engine#advanced)** · Which column identifies a row? Specifying it improved the result from 8 to 16 correct readings across 16 cases on eight new tables. [See the verification tests](https://github.com/raoul135/nerva-engine/tree/main/tests).
+- **[Upwork Job Alert Assistant](https://raoul.pages.dev/lab#sql)** · A $750 budget in a job title stopped an import. I traced it to a SQL formatter and added regression tests for amounts and apostrophes. [Read the reliability notes](https://github.com/raoul135/upwork-job-alert-assistant/blob/main/docs/RELIABILITY.md).
 
 ## Selected projects
 
@@ -24,4 +30,4 @@
 
 [See a test reject an unsupported claim](https://github.com/raoul135/upwork-job-alert-assistant/blob/main/tests/test_model_evaluation_v2.py#L42-L48) · [Portfolio](https://raoul.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/raoul-elevitsky-ai/)
 
-Antwerp, Belgium · Open to remote roles and freelance work · [solonerva@outlook.com](mailto:solonerva@outlook.com)
+Open to remote roles and freelance projects · [solonerva@outlook.com](mailto:solonerva@outlook.com) · [My path from independent study to local AI](https://raoul.pages.dev/about#journey)
